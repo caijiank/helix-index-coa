@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://peptidesonline.top/sitemap.xml
