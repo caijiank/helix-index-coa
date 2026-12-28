@@ -1,6 +1,19 @@
 # Peptides Online — reference directory
 
-> Peptide reference catalog | Peptides Online. This independent index distinguishes editorial contact from the original publishers.
+> Peptides Online | Peptide catalog and batch reports. This independent index distinguishes the archive editor from original document publishers.
+
+## Which Peptides Online links point to individual records?
+
+The Peptides Online directory contains 21 record pages among 79 links (26.6%). To reproduce this count, filter the exported URLs for filenames beginning with “record-”. The remaining 58 links include equipment listings and editorial notes.
+
+Record pages 21 · Other links 58
+
+For blends, preserve the full combination of names in the title. A search for just one component can also return a single-ingredient entry. A page count cannot establish how many batches were tested.
+
+- [Directory snapshot, 28 December 2026](https://peptidesonline.top/index.md)
+- [Source records in JSON](https://peptidesonline.top/docs/records.json)
+- [BPC-157](https://peptidesonline.top/record-bpc-157.html)
+- [Bacteriostatic Water](https://peptidesonline.top/record-bacteriostatic-water.html)
 
 ## Key pages
 
