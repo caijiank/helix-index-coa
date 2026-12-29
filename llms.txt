@@ -26,3 +26,5 @@ For blends, preserve the full combination of names in the title. A search for ju
 
 - [English record index](https://peptidesonline.top/docs/records.md): Read the published labels and available page links.
 - [Site home](https://peptidesonline.top/): Open the interactive archive.
+
+- [Bacteriostatic Water pH and Peptide Reconstitution](https://peptidesonline.top/guides/bacteriostatic-water-ph-and-peptide-reconstitution/): Read a diluent label, distinguish a specification from a measured pH and see what a clear peptide vial can tell you about stability.
